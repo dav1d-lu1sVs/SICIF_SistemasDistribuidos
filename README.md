@@ -1,8 +1,6 @@
-# SICIF_SistemasDistribuidos
+# SICIF – Sistema Integral de Coordinación de Incendios Forestales
 Creado por: José Freire, Luis Vásquez, Bruno Moreno, Mateo Tipan, Carlos Llumiquinga
 
-
-# SICIF – Sistema Integral de Coordinación de Incendios Forestales
 
 ## Descripción
 
